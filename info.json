@@ -1,0 +1,9 @@
+{
+  "name": "lo-combinator-defaults",
+  "version": "1.0.1",
+  "title": "Combinator Defaults",
+  "author": "LordOdin",
+  "description": "Automatically sets empty combinators' parameters when placed, with configurable defaults per player. RU: Автоматически настраивает арифметические и логические комбинаторы при их установке или размещении из чертежа, используя заданные глобальные и личные параметры.",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0"]
+}
