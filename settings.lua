@@ -5,7 +5,7 @@ data:extend({
     name = "acs-arith-input-default",
     setting_type = "startup",
     default_value = "Each",
-    allowed_values = {"Keep empty", "Each", "Any", "Every"},
+    allowed_values = {"Keep empty", "Each"},
     order = "a"
   },
   {
@@ -38,7 +38,7 @@ data:extend({
     name = "acs-arith-input-player",
     setting_type = "runtime-per-user",
     default_value = "Each",
-    allowed_values = {"Keep empty", "Each", "Any", "Every"},
+    allowed_values = {"Keep empty", "Each"},
     order = "e"
   },
   {
